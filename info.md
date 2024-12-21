@@ -7,7 +7,7 @@ None
 ### Return value
 |Type|Description|
 |----|-----------|
-|[SystemInfo](#systeminfo)|System information object|
+|[SystemInfo](https://github.com/alex-jung/apyefa/wiki/data_classes#system_info)|System information object|
 
 ### Example request
 ``` python
