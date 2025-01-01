@@ -11,7 +11,28 @@ class LocationType(StrEnum):
     UNKNOWN  = "unknown"
 ```
 # InfoType
+```python
+class InfoType(StrEnum):
+    AREA_INFO      = "areaInfo"
+    STOP_INFO      = "stopInfo"
+    STOP_BLOCKING  = "stopBlocking"
+    LINE_INFO      = "lineInfo"
+    LINE_BLOCKING  = "lineBlocking"
+    ROUTE_INFO     = "routeInfo"
+    ROUTE_BLOCKING = "routeBlocking"
+    GENERAL_INFO   = "generalInfo"
+    BANNER_INFO    = "bannerInfo"
+    TRAFFIC_INFO   = "trafficInformation"
+```
 # InfoPriority
+```python
+class InfoPriority(StrEnum):
+    VERY_LOW  = "veryLow"
+    LOW       = "low"
+    NORMAL    = "normal"
+    HIGH      = "high"
+    VERY_HIGH = "veryHigh"
+```
 # TransportType
 ```python
 class TransportType(IntEnum):
@@ -51,6 +72,19 @@ class LocationFilter(IntEnum):
     POST_CODES    = 64
 ```
 # PointTypeFilter
+```python
+class PointTypeFilter(StrEnum):
+    ANY       = "ANY"
+    BUS_POINT = "BUS_POINT"
+    ENTRANCE  = "ENTRANCE"
+    GIS_AREA  = "GIS_AREA"
+    GIS_POINT = "GIS_POINT"
+    LINE      = "LINE"
+    POI_AREA  = "POI_AREA"
+    POI_POINT = "POI_POINT"
+    STOP      = "STOP"
+    STREET    = "STREET"
+```
 # LineRequestType
 ```python
 class LineRequestType(IntEnum):
