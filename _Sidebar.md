@@ -28,13 +28,13 @@
 [geo_object]: https://github.com/alex-jung/apyefa/wiki/geo_object
 
 # Data classes
-* [SystemInfo][system_info]
-* [Location][location]
 * [Departure][departure]
-* [Operator][operator]
-* [Line][line]
-* [Leg][leg]
 * [Jorney][jorney]
+* [Leg][leg]
+* [Line][line]
+* [Location][location]
+* [Operator][operator]
+* [SystemInfo][system_info]
 
 [system_info]: https://github.com/alex-jung/apyefa/wiki/data_classes#system_info
 [location]: https://github.com/alex-jung/apyefa/wiki/data_classes#location
