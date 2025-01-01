@@ -1,15 +1,19 @@
-# LocationType
+# CoordFormat
 ```python
-class LocationType(StrEnum):
-    STOP     = "stop"
-    POI      = "poi"
-    ADDRESS  = "address"
-    STREET   = "street"
-    LOCALITY = "locality"
-    SUBURB   = "suburb"
-    PLATFORM = "platform"
-    UNKNOWN  = "unknown"
+class CoordFormat(StrEnum):
+    WGS84 = "WGS84 [dd.ddddd]"
 ```
+
+# InfoPriority
+```python
+class InfoPriority(StrEnum):
+    VERY_LOW  = "veryLow"
+    LOW       = "low"
+    NORMAL    = "normal"
+    HIGH      = "high"
+    VERY_HIGH = "veryHigh"
+```
+
 # InfoType
 ```python
 class InfoType(StrEnum):
@@ -24,15 +28,59 @@ class InfoType(StrEnum):
     BANNER_INFO    = "bannerInfo"
     TRAFFIC_INFO   = "trafficInformation"
 ```
-# InfoPriority
+
+# LineRequestType
 ```python
-class InfoPriority(StrEnum):
-    VERY_LOW  = "veryLow"
-    LOW       = "low"
-    NORMAL    = "normal"
-    HIGH      = "high"
-    VERY_HIGH = "veryHigh"
+class LineRequestType(IntEnum):
+    NONE              = 0
+    DEPARTURE_MONITOR = 1
+    STOP_TIMETABLE    = 2
+    TIMETABLE         = 4
+    ROUTE_MAPS        = 8
+    STATION_TIMETABLE = 16
 ```
+
+# LocationFilter
+```python
+class LocationFilter(IntEnum):
+    NO_FILTER     = 0
+    LOCATIONS     = 1
+    STOPS         = 2
+    STREETS       = 4
+    ADDRESSES     = 8
+    INTERSACTIONS = 16
+    POIS          = 32
+    POST_CODES    = 64
+```
+
+# LocationType
+```python
+class LocationType(StrEnum):
+    STOP     = "stop"
+    POI      = "poi"
+    ADDRESS  = "address"
+    STREET   = "street"
+    LOCALITY = "locality"
+    SUBURB   = "suburb"
+    PLATFORM = "platform"
+    UNKNOWN  = "unknown"
+```
+
+# PointTypeFilter
+```python
+class PointTypeFilter(StrEnum):
+    ANY       = "ANY"
+    BUS_POINT = "BUS_POINT"
+    ENTRANCE  = "ENTRANCE"
+    GIS_AREA  = "GIS_AREA"
+    GIS_POINT = "GIS_POINT"
+    LINE      = "LINE"
+    POI_AREA  = "POI_AREA"
+    POI_POINT = "POI_POINT"
+    STOP      = "STOP"
+    STREET    = "STREET"
+```
+
 # TransportType
 ```python
 class TransportType(IntEnum):
@@ -59,44 +107,4 @@ class TransportType(IntEnum):
     UNKNOWN                    = 99  # TBD
     FOOT_PATH                  = 100  # Fussweg
 ```
-# LocationFilter
-```python
-class LocationFilter(IntEnum):
-    NO_FILTER     = 0
-    LOCATIONS     = 1
-    STOPS         = 2
-    STREETS       = 4
-    ADDRESSES     = 8
-    INTERSACTIONS = 16
-    POIS          = 32
-    POST_CODES    = 64
-```
-# PointTypeFilter
-```python
-class PointTypeFilter(StrEnum):
-    ANY       = "ANY"
-    BUS_POINT = "BUS_POINT"
-    ENTRANCE  = "ENTRANCE"
-    GIS_AREA  = "GIS_AREA"
-    GIS_POINT = "GIS_POINT"
-    LINE      = "LINE"
-    POI_AREA  = "POI_AREA"
-    POI_POINT = "POI_POINT"
-    STOP      = "STOP"
-    STREET    = "STREET"
-```
-# LineRequestType
-```python
-class LineRequestType(IntEnum):
-    NONE              = 0
-    DEPARTURE_MONITOR = 1
-    STOP_TIMETABLE    = 2
-    TIMETABLE         = 4
-    ROUTE_MAPS        = 8
-    STATION_TIMETABLE = 16
-```
-# CoordFormat
-```python
-class CoordFormat(StrEnum):
-    WGS84 = "WGS84 [dd.ddddd]"
-```
+
