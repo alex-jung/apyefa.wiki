@@ -55,11 +55,11 @@
 * [CoordFormat][coord_format]
 
 
-[location_type]: https://github.com/alex-jung/apyefa/wiki/enums#location_type
-[info_type]: https://github.com/alex-jung/apyefa/wiki/enums#info_type
-[location_priority]: https://github.com/alex-jung/apyefa/wiki/enums#location_priority
-[transport_type]: https://github.com/alex-jung/apyefa/wiki/enums#transport_type
-[location_filter]: https://github.com/alex-jung/apyefa/wiki/enums#location_filter
-[point_type_filter]: https://github.com/alex-jung/apyefa/wiki/enums#point_type_filter
-[line_request_type]: https://github.com/alex-jung/apyefa/wiki/enums#line_request_type
-[coord_format]: https://github.com/alex-jung/apyefa/wiki/enums#coord_format
+[location_type]: https://github.com/alex-jung/apyefa/wiki/enums#locationtype
+[info_type]: https://github.com/alex-jung/apyefa/wiki/enums#infotype
+[location_priority]: https://github.com/alex-jung/apyefa/wiki/enums#locationpriority
+[transport_type]: https://github.com/alex-jung/apyefa/wiki/enums#transporttype
+[location_filter]: https://github.com/alex-jung/apyefa/wiki/enums#locationfilter
+[point_type_filter]: https://github.com/alex-jung/apyefa/wiki/enums#pointtypefilter
+[line_request_type]: https://github.com/alex-jung/apyefa/wiki/enums#linerequesttype
+[coord_format]: https://github.com/alex-jung/apyefa/wiki/enums#coordformat
