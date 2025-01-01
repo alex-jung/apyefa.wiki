@@ -45,15 +45,14 @@
 [jorney]: https://github.com/alex-jung/apyefa/wiki/data_classes#jorney
 
 # Enums
-* [LocationType][location_type]
-* [InfoType][info_type]
-* [InfoPriority][location_priority]
-* [TransportType][transport_type]
-* [LocationFilter][location_filter]
-* [PointTypeFilter][point_type_filter]
-* [LineRequestType][line_request_type]
 * [CoordFormat][coord_format]
-
+* [InfoPriority][location_priority]
+* [InfoType][info_type]
+* [LineRequestType][line_request_type]
+* [LocationFilter][location_filter]
+* [LocationType][location_type]
+* [PointTypeFilter][point_type_filter]
+* [TransportType][transport_type]
 
 [location_type]: https://github.com/alex-jung/apyefa/wiki/enums#locationtype
 [info_type]: https://github.com/alex-jung/apyefa/wiki/enums#infotype
